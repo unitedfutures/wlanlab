@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MIMO・MU-MIMO・ビームフォーミングとは｜無線LAN研究室</title>
+<meta name="description" content="Wi-Fiの速度を支えるアンテナ技術を解説。MIMO（複数アンテナで高速化）、MU-MIMO（複数機器へ同時）、ビームフォーミング（電波を狙って飛ばす）の違いをわかりやすく。">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="logo" href="/">
+      <span class="mark">📶</span>
+      <span><span class="name">無線LAN研究室</span><span class="since">since 2001・Wi-Fiの疑問に答える</span></span>
+    </a>
+    <nav class="gnav">
+      <a href="/basic/">基礎知識</a>
+      <a class="cur" href="/spec/">規格・技術</a>
+      <a href="/security/">セキュリティ</a>
+      <a href="/choose/">選び方</a>
+      <a href="/trouble/">お悩み解決</a>
+      <a href="/words/">用語辞典</a>
+    </nav>
+  </div>
+</header>
+
+<main class="article">
+  <div class="breadcrumb"><a href="/">ホーム</a> › <a href="/spec/">規格・技術</a> › MIMO</div>
+  <span class="cat-badge">規格・技術</span>
+  <h1>MIMO・MU-MIMO・ビームフォーミングとは</h1>
+  <div class="meta"><span>📅 2026/07/13 更新</span><span>⏱ 読了 約5分</span></div>
+
+  <p class="lead">Wi-Fiルーターに何本もアンテナが立っていたり、「4×4」といった表記を見たことはありませんか。これらは<strong>複数のアンテナを使って通信を速く・安定させる技術</strong>に関わるものです。代表的な3つを整理します。</p>
+
+  <h2>MIMO — 複数アンテナで同時に送って高速化</h2>
+  <p><strong>MIMO（マイモ）</strong>は「Multiple Input Multiple Output」の略。送信側と受信側の<strong>両方に複数のアンテナ</strong>を用意し、複数のデータの流れ（ストリーム）を同時に送る技術です。1車線の道路を複数車線に増やすイメージで、その分だけ通信が速くなります。</p>
+  <p>「2×2」「4×4」という表記は、送信アンテナ数×受信アンテナ数を表します。数字が大きいほど同時に流せるストリームが増え、高速化します。</p>
+
+  <h2>MU-MIMO — 複数の機器へ同時に</h2>
+  <p>初期のMIMO（SU-MIMO）は、複数アンテナを使っても<strong>一度に相手にできるのは1台</strong>でした。<strong>MU-MIMO（マルチユーザーMIMO）</strong>は、その名の通り<strong>複数の機器へ同時にデータを送れる</strong>ように進化させたものです。</p>
+  <p>家族それぞれがスマホやテレビを使う家庭では、順番待ちが減り、全体がスムーズになります。<a href="/spec/wifi6.html">Wi-Fi 6</a>では上り方向（機器→ルーター）にも対応し、さらに多くの機器を並行してさばけるようになりました。</p>
+
+  <h2>ビームフォーミング — 電波を狙って飛ばす</h2>
+  <p>通常、電波は電球のように四方へ広がります。<strong>ビームフォーミング</strong>は、複数アンテナの電波を制御して、<strong>接続相手の方向へ集中的に飛ばす</strong>技術です。懐中電灯のように狙いを定めることで、電波が届きやすくなり、離れた場所でも通信が安定します。</p>
+
+  <div class="tip">
+    <div class="tip-h">💡 ワンポイント</div>
+    <p>これらの技術は、<strong>ルーターと子機の両方が対応していて初めて</strong>効果を発揮します。アンテナが多いルーターでも、つなぐスマホ側が2本なら、その通信は2本分が上限になります。</p>
+  </div>
+
+  <h2>3つの技術の違い</h2>
+  <table>
+    <thead><tr><th>技術</th><th>ねらい</th><th>ひとことで</th></tr></thead>
+    <tbody>
+      <tr><td>MIMO</td><td>高速化</td><td>複数アンテナで同時送信し車線を増やす</td></tr>
+      <tr><td>MU-MIMO</td><td>多台数対応</td><td>複数の機器へ同時に送る</td></tr>
+      <tr><td>ビームフォーミング</td><td>到達性・安定</td><td>電波を相手に向けて集中</td></tr>
+    </tbody>
+  </table>
+
+  <h2>まとめ</h2>
+  <ul>
+    <li><strong>MIMO</strong>は複数アンテナで高速化、<strong>MU-MIMO</strong>は複数機器へ同時、<strong>ビームフォーミング</strong>は狙って飛ばす。</li>
+    <li>いずれも<strong>ルーターと子機の双方が対応</strong>して効く。</li>
+  </ul>
+
+  <div class="related">
+    <h2>次に読む</h2>
+    <div class="related-grid">
+      <a href="/spec/wifi6.html">Wi-Fi 6（11ax）とは</a>
+      <a href="/spec/channel.html">チャネルと帯域幅（20〜320MHz）</a>
+      <a href="/basic/modulation.html">変調技術：スペクトラム拡散とOFDM</a>
+      <a href="/choose/router.html">失敗しないルーターの選び方</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="f-inner">
+    <span>© 無線LAN研究室 — since 2001</span>
+    <span class="f-links"><a href="/about/">運営者について</a>・<a href="/contact/">お問い合わせ</a>・<a href="/privacy/">プライバシー</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

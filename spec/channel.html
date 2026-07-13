@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wi-Fiのチャネルと帯域幅（20〜320MHz）とは｜無線LAN研究室</title>
+<meta name="description" content="Wi-Fiのチャネルと帯域幅をわかりやすく解説。20/40/80/160/320MHzの違い、チャネルボンディング、電波干渉を避けるコツまで、速度と混雑のトレードオフを整理します。">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="logo" href="/">
+      <span class="mark">📶</span>
+      <span><span class="name">無線LAN研究室</span><span class="since">since 2001・Wi-Fiの疑問に答える</span></span>
+    </a>
+    <nav class="gnav">
+      <a href="/basic/">基礎知識</a>
+      <a class="cur" href="/spec/">規格・技術</a>
+      <a href="/security/">セキュリティ</a>
+      <a href="/choose/">選び方</a>
+      <a href="/trouble/">お悩み解決</a>
+      <a href="/words/">用語辞典</a>
+    </nav>
+  </div>
+</header>
+
+<main class="article">
+  <div class="breadcrumb"><a href="/">ホーム</a> › <a href="/spec/">規格・技術</a> › チャネルと帯域幅</div>
+  <span class="cat-badge">規格・技術</span>
+  <h1>チャネルと帯域幅（20〜320MHz）とは</h1>
+  <div class="meta"><span>📅 2026/07/13 更新</span><span>⏱ 読了 約5分</span></div>
+
+  <p class="lead">Wi-Fiが「遅い」「不安定」の原因の多くは、電波の<strong>チャネル（通り道）</strong>の混雑にあります。チャネルと帯域幅のしくみを知ると、なぜ混むのか、どう避ければよいのかが見えてきます。</p>
+
+  <h2>チャネルとは — 電波の「通り道」</h2>
+  <p>Wi-Fiが使う周波数帯（2.4GHz・5GHzなど）は、細かい区画に分けられています。この一区画が<strong>チャネル</strong>です。道路にたとえるなら、周波数帯が「幹線道路」、チャネルがその中の「車線」にあたります。</p>
+  <p>近所のWi-Fiと<strong>同じチャネルが重なると、電波が干渉して</strong>速度低下や不安定の原因になります。とくに集合住宅では、周囲と混み合いやすくなります。</p>
+
+  <h2>帯域幅とは — 「道幅」の広さ</h2>
+  <p><strong>帯域幅</strong>は、1回の通信で使う周波数の幅です。<strong>20 / 40 / 80 / 160 / 320MHz</strong>と広がり、幅が広いほど一度に多くのデータを流せます。近年の高速化は、この道幅を広げることで実現されてきました。</p>
+  <table>
+    <thead><tr><th>帯域幅</th><th>主な世代</th><th>特徴</th></tr></thead>
+    <tbody>
+      <tr><td>20 / 40MHz</td><td>〜11n</td><td>狭いが混信に強い（2.4GHz向き）</td></tr>
+      <tr><td>80 / 160MHz</td><td>11ac / ax</td><td>高速。5GHz・6GHzで活きる</td></tr>
+      <tr><td>320MHz</td><td>Wi-Fi 7</td><td>最速。6GHzの広い空きが前提</td></tr>
+    </tbody>
+  </table>
+
+  <h2>速さと混雑はトレードオフ</h2>
+  <p>「道幅を広げれば速くなるなら、常に最大幅でいいのでは？」と思うかもしれません。ですが、幅を広げると<strong>使える独立チャネルの数が減り、他の電波と重なりやすく</strong>なります。複数の狭いチャネルを束ねて広くする技術を<strong>チャネルボンディング</strong>と呼びますが、束ねるほど混信のリスクも上がるのです。</p>
+  <p>とくに<strong>2.4GHz帯は、干渉せず使える独立チャネルが実質3つしかない</strong>ため、もともと混雑しがち。だからこそ、空いている5GHz・6GHz帯が高速通信に向いています。</p>
+
+  <div class="tip">
+    <div class="tip-h">💡 ワンポイント</div>
+    <p>多くのルーターは空いているチャネルを自動選択しますが、集合住宅などで不安定なときは、設定画面から<strong>手動でチャネルを変える</strong>と改善することがあります。5GHz帯に切り替えるのも有効です。</p>
+  </div>
+
+  <h2>まとめ</h2>
+  <ul>
+    <li><strong>チャネル</strong>は電波の通り道。近所と重なると<strong>干渉</strong>して遅くなる。</li>
+    <li><strong>帯域幅</strong>は道幅。広いほど速いが、<strong>混信しやすく独立チャネルが減る</strong>。</li>
+    <li>混雑時は<strong>チャネル変更や5GHzへの切り替え</strong>が有効。</li>
+  </ul>
+
+  <div class="related">
+    <h2>次に読む</h2>
+    <div class="related-grid">
+      <a href="/trouble/slow/">Wi-Fiが遅い・重い時の対処</a>
+      <a href="/basic/frequency.html">2.4 / 5 / 6GHzの違いと使い分け</a>
+      <a href="/spec/wifi7.html">Wi-Fi 7（11be）とは</a>
+      <a href="/spec/mimo.html">MIMO・MU-MIMO・ビームフォーミング</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="f-inner">
+    <span>© 無線LAN研究室 — since 2001</span>
+    <span class="f-links"><a href="/about/">運営者について</a>・<a href="/contact/">お問い合わせ</a>・<a href="/privacy/">プライバシー</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
