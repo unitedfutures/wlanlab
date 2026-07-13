@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>用語辞典 — Wi-Fi・無線LANの用語をやさしく解説｜無線LAN研究室</title>
+<meta name="description" content="Wi-Fi・無線LANの専門用語をわかりやすく解説する用語辞典。規格・電波・通信技術・機器・セキュリティまで、よく出る用語を分野別にまとめました。">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="logo" href="/">
+      <span class="mark">📶</span>
+      <span><span class="name">無線LAN研究室</span><span class="since">since 2001・Wi-Fiの疑問に答える</span></span>
+    </a>
+    <nav class="gnav">
+      <a href="/basic/">基礎知識</a>
+      <a href="/spec/">規格・技術</a>
+      <a href="/security/">セキュリティ</a>
+      <a href="/choose/">選び方</a>
+      <a href="/trouble/">お悩み解決</a>
+      <a class="cur" href="/words/">用語辞典</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page-head">
+  <div class="breadcrumb"><a href="/">ホーム</a> › 用語辞典</div>
+  <span class="cat-badge">用語辞典</span>
+  <h1>Wi-Fi・無線LAN 用語辞典</h1>
+  <p>Wi-Fiにまつわる専門用語を、やさしい言葉で解説します。分野別にまとめているので、気になる言葉を探してみてください。より詳しい解説記事へのリンクも添えています。</p>
+</div>
+
+<main class="article">
+
+  <div class="gloss-jump">
+    <a href="#standards">規格・世代</a>
+    <a href="#radio">周波数・電波</a>
+    <a href="#tech">通信技術</a>
+    <a href="#device">機器・構成</a>
+    <a href="#security">セキュリティ</a>
+    <a href="#mechanism">通信のしくみ</a>
+  </div>
+
+  <section class="gloss-sec" id="standards">
+    <h2>規格・世代</h2>
+    <div class="term"><div class="tname">IEEE 802.11</div><div class="tdef">無線LANの技術仕様を定める規格の総称。末尾の記号（b/g/n/ac/ax/be）で世代を表す。<a href="/basic/standards.html">規格を整理</a>。</div></div>
+    <div class="term"><div class="tname">Wi-Fi</div><div class="tdef">業界団体Wi-Fi Alliance（旧WECA）が、機器同士の相互接続を認定したブランド名。日常では「無線LAN」とほぼ同義。<a href="/basic/what-is-wifi.html">詳しく</a>。</div></div>
+    <div class="term"><div class="tname">Wi-Fi 6 <span class="en">IEEE802.11ax</span></div><div class="tdef">2019年登場の世代。速度より「多台数を効率よくさばく」ことに主眼。<a href="/spec/wifi6.html">詳しく</a>。</div></div>
+    <div class="term"><div class="tname">Wi-Fi 6E</div><div class="tdef">Wi-Fi 6に6GHz帯を追加した拡張版。技術の中身はWi-Fi 6と同じ。<a href="/spec/wifi6e.html">詳しく</a>。</div></div>
+    <div class="term"><div class="tname">Wi-Fi 7 <span class="en">IEEE802.11be</span></div><div class="tdef">最大46Gbpsの最新世代。複数帯域を束ねるMLOが目玉。<a href="/spec/wifi7.html">詳しく</a>。</div></div>
+  </section>
+
+  <section class="gloss-sec" id="radio">
+    <h2>周波数・電波</h2>
+    <div class="term"><div class="tname">2.4GHz帯</div><div class="tdef">遠くまで届き障害物に強いが、多くの機器と干渉して混雑しやすい帯域。<a href="/basic/frequency.html">使い分け</a>。</div></div>
+    <div class="term"><div class="tname">5GHz帯</div><div class="tdef">高速で干渉が少なく安定するが、障害物に弱く近距離向きの帯域。</div></div>
+    <div class="term"><div class="tname">6GHz帯</div><div class="tdef">2022年解禁の新帯域。広く空いていて超高速・低遅延だが、Wi-Fi 6E以降の対応機器が必要。</div></div>
+    <div class="term"><div class="tname">チャネル</div><div class="tdef">周波数帯を細かく区切った電波の「通り道」。近所と重なると干渉して遅くなる。<a href="/spec/channel.html">詳しく</a>。</div></div>
+    <div class="term"><div class="tname">帯域幅</div><div class="tdef">1回の通信に使う周波数の幅（20〜320MHz）。広いほど速いが混信しやすい。</div></div>
+    <div class="term"><div class="tname">チャネルボンディング</div><div class="tdef">複数の狭いチャネルを束ねて帯域幅を広げ、高速化する技術。</div></div>
+  </section>
+
+  <section class="gloss-sec" id="tech">
+    <h2>通信技術</h2>
+    <div class="term"><div class="tname">MIMO <span class="en">マイモ</span></div><div class="tdef">送受信の両方に複数アンテナを使い、複数のデータを同時に流して高速化する技術。<a href="/spec/mimo.html">詳しく</a>。</div></div>
+    <div class="term"><div class="tname">MU-MIMO</div><div class="tdef">複数の機器へ同時にデータを送れるMIMO。多台数の家庭で順番待ちを減らす。</div></div>
+    <div class="term"><div class="tname">ビームフォーミング</div><div class="tdef">電波を接続相手の方向へ集中して飛ばし、到達性と安定性を高める技術。</div></div>
+    <div class="term"><div class="tname">OFDM</div><div class="tdef">1つの信号を多数のサブキャリアに分けて並列送信し、高速化する変調方式。<a href="/basic/modulation.html">詳しく</a>。</div></div>
+    <div class="term"><div class="tname">OFDMA</div><div class="tdef">OFDMを発展させ、細分化した電波を複数機器へ同時に割り当てる方式。Wi-Fi 6の要。</div></div>
+    <div class="term"><div class="tname">MLO <span class="en">マルチリンクオペレーション</span></div><div class="tdef">複数の周波数帯を同時に束ねて使うWi-Fi 7の目玉技術。高速・低遅延・安定を実現。<a href="/spec/wifi7.html">詳しく</a>。</div></div>
+    <div class="term"><div class="tname">QAM</div><div class="tdef">1回の変調で運ぶ情報量を表す方式。1024-QAM（Wi-Fi 6）→4096-QAM（Wi-Fi 7）と密度が向上。</div></div>
+    <div class="term"><div class="tname">TWT <span class="en">Target Wake Time</span></div><div class="tdef">機器と通信タイミングを取り決め、それ以外は休ませて省電力化するWi-Fi 6の技術。</div></div>
+    <div class="term"><div class="tname">スペクトラム拡散 <span class="en">DSSS / FHSS</span></div><div class="tdef">信号を広い帯域に薄く広げてノイズや干渉に強くする、初期無線LANの基盤技術。<a href="/basic/modulation.html">詳しく</a>。</div></div>
+  </section>
+
+  <section class="gloss-sec" id="device">
+    <h2>機器・構成</h2>
+    <div class="term"><div class="tname">アクセスポイント <span class="en">AP</span></div><div class="tdef">電波を飛ばし、有線と無線を橋渡しする親機。家庭ではルーターが兼ねる。<a href="/basic/devices.html">機器の違い</a>。</div></div>
+    <div class="term"><div class="tname">ルーター</div><div class="tdef">回線を各機器へ振り分ける機能とAP機能を持つ、家庭Wi-Fiの中心となる親機。</div></div>
+    <div class="term"><div class="tname">中継機 <span class="en">リピーター</span></div><div class="tdef">親機の電波を受け取り中継して届く範囲を広げる、手軽で安価な機器。</div></div>
+    <div class="term"><div class="tname">メッシュWi-Fi</div><div class="tdef">複数ノードで家全体を切れ目なく包む方式。移動しても自動で最適なノードに切り替わる。</div></div>
+    <div class="term"><div class="tname">SSID / ESSID</div><div class="tdef">Wi-Fiネットワークにつけられた名前（識別子）。接続先を指定するために使う。</div></div>
+    <div class="term"><div class="tname">ビーコン</div><div class="tdef">アクセスポイントが自分の存在を知らせるために定期発信する電波。</div></div>
+    <div class="term"><div class="tname">MACアドレス</div><div class="tdef">ネットワーク機器ごとに割り当てられた固有の識別番号。</div></div>
+    <div class="term"><div class="tname">インフラ / アドホックモード</div><div class="tdef">APを介する通信方式（インフラ）と、端末同士が直接つなぐ方式（アドホック）。<a href="/basic/mode.html">詳しく</a>。</div></div>
+    <div class="term"><div class="tname">バンドステアリング</div><div class="tdef">2.4GHzと5GHzを自動で振り分け、機器を最適な帯域につなぐ機能。</div></div>
+  </section>
+
+  <section class="gloss-sec" id="security">
+    <h2>セキュリティ</h2>
+    <div class="term"><div class="tname">WPA2 / WPA3</div><div class="tdef">現在主流のWi-Fi暗号化方式。WPA3が最新・最も安全。<a href="/security/wpa.html">設定方法</a>。</div></div>
+    <div class="term"><div class="tname">WEP</div><div class="tdef">最初期の暗号化方式。深刻な脆弱性があり、現在は使ってはいけない。<a href="/security/encryption.html">暗号化の歴史</a>。</div></div>
+    <div class="term"><div class="tname">TKIP / AES</div><div class="tdef">暗号化に使われる技術。AESは強力で、WPA2/WPA3で採用されている。</div></div>
+    <div class="term"><div class="tname">VPN</div><div class="tdef">通信を暗号化されたトンネルに通す技術。公衆Wi-Fiを安全に使うのに有効。<a href="/security/public-wifi.html">詳しく</a>。</div></div>
+    <div class="term"><div class="tname">MACアドレスフィルタリング</div><div class="tdef">登録した機器だけ接続を許可する仕組み。ただし偽装可能で効果は限定的。<a href="/security/myths.html">効果を検証</a>。</div></div>
+    <div class="term"><div class="tname">SSIDステルス</div><div class="tdef">SSIDを非公開にして一覧に出さない設定。専用ツールで拾えるため気休め程度。</div></div>
+    <div class="term"><div class="tname">ゲストWi-Fi</div><div class="tdef">来客用に隔離された別ネットワーク。家庭内の機器を守れる。<a href="/security/guest.html">詳しく</a>。</div></div>
+  </section>
+
+  <section class="gloss-sec" id="mechanism">
+    <h2>通信のしくみ</h2>
+    <div class="term"><div class="tname">CSMA/CA</div><div class="tdef">無線LANのアクセス制御方式。衝突を検出できないため、待機と譲り合いで事前に「回避」する。<a href="/basic/access.html">詳しく</a>。</div></div>
+    <div class="term"><div class="tname">RTS/CTS</div><div class="tdef">送信前に「送っていい？→どうぞ」と確認し、隠れ端末問題による衝突を減らす仕組み。</div></div>
+    <div class="term"><div class="tname">隠れ端末問題</div><div class="tdef">互いの電波が届かない端末同士が、同時送信して衝突してしまう無線ならではの問題。</div></div>
+    <div class="term"><div class="tname">フレーム</div><div class="tdef">通信データをまとめる単位。役割ごとに管理・制御・データの3種に分かれる。<a href="/basic/frame.html">詳しく</a>。</div></div>
+    <div class="term"><div class="tname">FCS <span class="en">フレームチェックシーケンス</span></div><div class="tdef">フレーム末尾に付き、通信の誤りを検出するための符号。</div></div>
+  </section>
+
+  <div class="related">
+    <h2>各分野をもっと学ぶ</h2>
+    <div class="related-grid">
+      <a href="/basic/">基礎知識をはじめから</a>
+      <a href="/spec/">規格・技術を深掘り</a>
+      <a href="/security/">セキュリティ対策</a>
+      <a href="/choose/router.html">失敗しないルーターの選び方</a>
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="f-inner">
+    <span>© 無線LAN研究室 — since 2001</span>
+    <span class="f-links"><a href="/about/">運営者について</a>・<a href="/contact/">お問い合わせ</a>・<a href="/privacy/">プライバシー</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -135,6 +135,18 @@ tbody tr:nth-child(even){background:var(--surface-alt);}
 .cta .cta-btn{background:var(--accent); color:#fff; font-size:13px; font-weight:600; padding:9px 16px; border-radius:8px; white-space:nowrap;}
 .cta .cta-btn:hover{background:var(--accent-dark); text-decoration:none;}
 
+/* glossary */
+.gloss-jump{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 8px;}
+.gloss-jump a{font-size:13px; color:var(--text-sub); background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:6px 14px;}
+.gloss-jump a:hover{border-color:var(--border-strong); text-decoration:none; color:var(--accent);}
+.gloss-sec{scroll-margin-top:70px;}
+.gloss-sec h2{font-size:18px; font-weight:700; margin:34px 0 4px; padding-top:8px; border-top:1px solid var(--border);}
+.term{padding:14px 0; border-bottom:1px solid var(--border);}
+.term:last-child{border-bottom:none;}
+.term .tname{font-weight:600; font-size:15px;}
+.term .tname .en{font-weight:400; color:var(--text-muted); font-size:13px; margin-left:6px;}
+.term .tdef{font-size:14px; color:var(--text-sub); line-height:1.75; margin-top:4px;}
+
 /* footer */
 .site-footer{background:var(--surface); border-top:1px solid var(--border); padding:20px;}
 .site-footer .f-inner{max-width:820px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; font-size:12px; color:var(--text-muted);}
