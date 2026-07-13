@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wi-Fi暗号化の歴史：WEPからWPA3まで｜無線LAN研究室</title>
+<meta name="description" content="なぜWEPは危険で使ってはいけないのか。Wi-Fiの暗号化技術がWEP→WPA→WPA2→WPA3へと進化してきた歴史と、TKIP・AESなどの技術をわかりやすく解説します。">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="logo" href="/">
+      <span class="mark">📶</span>
+      <span><span class="name">無線LAN研究室</span><span class="since">since 2001・Wi-Fiの疑問に答える</span></span>
+    </a>
+    <nav class="gnav">
+      <a href="/basic/">基礎知識</a>
+      <a href="/spec/">規格・技術</a>
+      <a class="cur" href="/security/">セキュリティ</a>
+      <a href="/choose/">選び方</a>
+      <a href="/trouble/">お悩み解決</a>
+      <a href="/words/">用語辞典</a>
+    </nav>
+  </div>
+</header>
+
+<main class="article">
+  <div class="breadcrumb"><a href="/">ホーム</a> › <a href="/security/">セキュリティ</a> › 暗号化の歴史</div>
+  <span class="cat-badge">セキュリティ</span>
+  <h1>Wi-Fi暗号化の歴史：WEPからWPA3まで</h1>
+  <div class="meta"><span>📅 2026/07/13 更新</span><span>⏱ 読了 約6分</span></div>
+
+  <p class="lead">Wi-Fiの暗号化方式には、WEP・WPA・WPA2・WPA3と複数の世代があります。なぜ何度も新しくなってきたのか——それは、古い方式が次々と「破られてきた」歴史でもあります。順に見ていきましょう。</p>
+
+  <h2>そもそも、なぜ暗号化が必要か</h2>
+  <p>有線LANは通信がケーブルの中に閉じていますが、<strong>無線LANは電波が周囲に広がる</strong>ため、そのままでは第三者に通信を拾われかねません。この「漏れ」を前提に、通信をスクランブルして守るのが暗号化です。有線と同等の安全性を——そんな思いから、最初の方式が生まれました。</p>
+
+  <h2>WEP — 最初の暗号化、しかし脆弱</h2>
+  <p><strong>WEP（Wired Equivalent Privacy）</strong>は、IEEE802.11bで最初に採用された暗号化技術です。名前の通り「有線と同等の安全性」を目指しました。しかし後に<strong>深刻な脆弱性</strong>が見つかり、「AirSnort」のような解析ツールを使えば<strong>短時間で解読できてしまう</strong>ことが判明します。</p>
+  <p>WEPは<strong>もはや安全ではありません</strong>。設定画面に残っていても、絶対に選んではいけない方式です。</p>
+
+  <h2>WPA — 応急処置としての改良</h2>
+  <p>WEPの危険が明らかになり、急いで用意された改良版が<strong>WPA</strong>です。<strong>TKIP</strong>という仕組みで、暗号鍵を通信のたびに変えるなどしてWEPの弱点を補いました。ただしWPAも既存機器を活かすための過渡的な方式で、今では推奨されません。</p>
+
+  <h2>WPA2 — 長年の標準</h2>
+  <p><strong>WPA2</strong>は2004年に登場し、長く家庭・企業の標準となってきました。強力な暗号アルゴリズム<strong>AES</strong>を採用し、実用上十分な安全性を持ちます。現在も広く使われている、信頼できる方式です。</p>
+
+  <h2>WPA3 — 現在の最新・最も安全</h2>
+  <p><strong>WPA3</strong>は2018年に登場した最新方式です。パスワードを狙う<strong>総当たり攻撃に強い</strong>新しい鍵交換の仕組みを採用し、WPA2の弱点をさらに補強しました。対応機器なら、これを選ぶのが最善です。</p>
+
+  <h2>暗号化方式の変遷まとめ</h2>
+  <table>
+    <thead><tr><th>方式</th><th>主な技術</th><th>今の評価</th></tr></thead>
+    <tbody>
+      <tr><td>WEP</td><td>—</td><td>✕ 危険・使用禁止</td></tr>
+      <tr><td>WPA</td><td>TKIP</td><td>△ 非推奨</td></tr>
+      <tr><td>WPA2</td><td>AES</td><td>○ 実用十分</td></tr>
+      <tr><td>WPA3</td><td>AES＋強化鍵交換</td><td>◎ 最優先</td></tr>
+    </tbody>
+  </table>
+
+  <div class="tip">
+    <div class="tip-h">💡 ワンポイント</div>
+    <p>暗号化が何度も更新されてきたのは、攻撃側との「いたちごっこ」だから。だからこそ、<strong>最新の方式を選び、機器を更新し続ける</strong>ことが、最良のセキュリティ対策になります。</p>
+  </div>
+
+  <h2>まとめ</h2>
+  <ul>
+    <li>暗号化は<strong>WEP→WPA→WPA2→WPA3</strong>と、破られては強化されてきた。</li>
+    <li><strong>WEP・WPAは危険</strong>、WPA2は実用十分、<strong>WPA3が最優先</strong>。</li>
+    <li>安全の要は<strong>最新方式の選択と機器の更新</strong>。</li>
+  </ul>
+
+  <div class="related">
+    <h2>次に読む</h2>
+    <div class="related-grid">
+      <a href="/security/wpa.html">WPA2とWPA3の違いと必須設定</a>
+      <a href="/security/myths.html">MACフィルタ・SSIDステルスは効く？</a>
+      <a href="/security/risks.html">タダ乗り・のぞき見のリスクと対策</a>
+      <a href="/basic/standards.html">Wi-Fiの規格を整理【11b〜Wi-Fi 7】</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="f-inner">
+    <span>© 無線LAN研究室 — since 2001</span>
+    <span class="f-links"><a href="/about/">運営者について</a>・<a href="/contact/">お問い合わせ</a>・<a href="/privacy/">プライバシー</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

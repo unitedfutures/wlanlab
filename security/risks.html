@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wi-Fiのタダ乗り・のぞき見のリスクと対策｜無線LAN研究室</title>
+<meta name="description" content="Wi-Fiを勝手に使われる「タダ乗り」や通信を「のぞき見」される危険とは何か。実際に起こりうる被害と、家庭で今すぐできる具体的な対策をわかりやすく解説します。">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="logo" href="/">
+      <span class="mark">📶</span>
+      <span><span class="name">無線LAN研究室</span><span class="since">since 2001・Wi-Fiの疑問に答える</span></span>
+    </a>
+    <nav class="gnav">
+      <a href="/basic/">基礎知識</a>
+      <a href="/spec/">規格・技術</a>
+      <a class="cur" href="/security/">セキュリティ</a>
+      <a href="/choose/">選び方</a>
+      <a href="/trouble/">お悩み解決</a>
+      <a href="/words/">用語辞典</a>
+    </nav>
+  </div>
+</header>
+
+<main class="article">
+  <div class="breadcrumb"><a href="/">ホーム</a> › <a href="/security/">セキュリティ</a> › タダ乗り・のぞき見</div>
+  <span class="cat-badge">セキュリティ</span>
+  <h1>Wi-Fiのタダ乗り・のぞき見のリスクと対策</h1>
+  <div class="meta"><span>📅 2026/07/13 更新</span><span>⏱ 読了 約5分</span></div>
+
+  <p class="lead">「家のWi-Fi、誰かに勝手に使われていないかな？」——漠然とした不安を持つ方は少なくありません。無線LANは電波が外に漏れるため、有線にはない固有のリスクがあります。何が起こりうるのか、どう防ぐのかを整理します。</p>
+
+  <h2>Wi-Fiならではのリスク</h2>
+  <p>有線LANは物理的なケーブルの中だけを通信が流れますが、<strong>無線LANは電波が周囲に広がる</strong>ため、家の外からでも電波を拾える可能性があります。ここから2つのリスクが生まれます。</p>
+
+  <h3>① タダ乗り（不正利用）</h3>
+  <p>パスワードが甘い、あるいは無設定のWi-Fiは、第三者に<strong>勝手に接続されて使われる</strong>ことがあります。単に通信量を消費されるだけでなく、そのWi-Fi経由で<strong>犯罪行為をされると、回線の契約者が疑われる</strong>おそれもあります。</p>
+
+  <h3>② のぞき見（盗聴）</h3>
+  <p>暗号化が弱い・古いと、飛び交う通信を<strong>傍受して中身を読み取られる</strong>危険があります。ID・パスワードや個人情報が狙われかねません。とくに後述する古い暗号化方式は要注意です。</p>
+
+  <h2>今すぐできる対策</h2>
+  <ol>
+    <li><strong>暗号化方式をWPA3（またはWPA2）に</strong>…最重要。古いWEP・WPAは使わない。<a href="/security/wpa.html">設定方法はこちら</a>。</li>
+    <li><strong>強い・長いパスワードにする</strong>…初期値や単純な文字列は避ける。</li>
+    <li><strong>ルーター管理画面のパスワードも変更</strong>…Wi-Fiのパスワードとは別。初期値のままにしない。</li>
+    <li><strong>ファームウェアを更新する</strong>…既知の弱点をふさぐ更新を適用。自動更新があればオンに。</li>
+    <li><strong>来客・家電はネットワークを分ける</strong>…<a href="/security/guest.html">ゲスト用Wi-Fi</a>を活用。</li>
+  </ol>
+
+  <div class="tip">
+    <div class="tip-h">💡 ワンポイント</div>
+    <p>「タダ乗りされていないか」は、ルーターの管理画面にある<strong>接続機器の一覧</strong>で確認できます。身に覚えのない機器がいれば、パスワードを変更しましょう。定期的にのぞく習慣をつけると安心です。</p>
+  </div>
+
+  <h2>過度に心配しすぎないために</h2>
+  <p>不安をあおる情報も多いですが、<strong>WPA3/WPA2で強いパスワードを設定し、機器を最新に保つ</strong>——この基本さえ押さえれば、一般家庭で被害に遭う可能性は大きく下がります。恐れるより、正しく設定することが何より効果的です。</p>
+
+  <h2>まとめ</h2>
+  <ul>
+    <li>無線LANは電波が漏れるため<strong>タダ乗り・のぞき見</strong>のリスクがある。</li>
+    <li>対策の柱は<strong>強い暗号化＋長いパスワード＋機器の更新</strong>。</li>
+    <li>接続機器一覧を<strong>ときどき確認</strong>する習慣を。</li>
+  </ul>
+
+  <div class="related">
+    <h2>次に読む</h2>
+    <div class="related-grid">
+      <a href="/security/wpa.html">WPA2とWPA3の違いと必須設定</a>
+      <a href="/security/public-wifi.html">公衆Wi-Fiを安全に使う方法</a>
+      <a href="/security/myths.html">MACフィルタ・SSIDステルスは効く？</a>
+      <a href="/security/guest.html">ゲスト用Wi-Fi・IoT機器の分離</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="f-inner">
+    <span>© 無線LAN研究室 — since 2001</span>
+    <span class="f-links"><a href="/about/">運営者について</a>・<a href="/contact/">お問い合わせ</a>・<a href="/privacy/">プライバシー</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MACアドレスフィルタリング・SSIDステルスは効果ある？｜無線LAN研究室</title>
+<meta name="description" content="Wi-Fiセキュリティ対策としてよく紹介されるMACアドレスフィルタリングやSSIDステルス（非公開）。その本当の効果と限界を正直に検証し、本当に有効な対策を解説します。">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="logo" href="/">
+      <span class="mark">📶</span>
+      <span><span class="name">無線LAN研究室</span><span class="since">since 2001・Wi-Fiの疑問に答える</span></span>
+    </a>
+    <nav class="gnav">
+      <a href="/basic/">基礎知識</a>
+      <a href="/spec/">規格・技術</a>
+      <a class="cur" href="/security/">セキュリティ</a>
+      <a href="/choose/">選び方</a>
+      <a href="/trouble/">お悩み解決</a>
+      <a href="/words/">用語辞典</a>
+    </nav>
+  </div>
+</header>
+
+<main class="article">
+  <div class="breadcrumb"><a href="/">ホーム</a> › <a href="/security/">セキュリティ</a> › よくある対策の効果</div>
+  <span class="cat-badge">セキュリティ</span>
+  <h1>MACフィルタ・SSIDステルスは効果ある？</h1>
+  <div class="meta"><span>📅 2026/07/13 更新</span><span>⏱ 読了 約5分</span></div>
+
+  <p class="lead">Wi-Fiのセキュリティ対策として、昔からよく紹介されるのが「MACアドレスフィルタリング」と「SSIDステルス（非公開）」です。ですが、この2つは<strong>効果が過大に語られがち</strong>。実際のところどうなのかを、正直に検証します。</p>
+
+  <h2>MACアドレスフィルタリングとは</h2>
+  <p>機器ごとに固有の<strong>MACアドレス</strong>を使い、「登録した機器だけ接続を許可する」仕組みです。一見すると強力に思えます。</p>
+  <h3>その限界</h3>
+  <p>しかしMACアドレスは、通信の<strong>パケットのヘッダに含まれて飛んでいる</strong>ため、電波を観測すれば読み取れてしまいます。読み取ったアドレスに<strong>なりすます（偽装する）</strong>ことは技術的に難しくなく、その気になる相手には突破されます。つまり、<strong>本格的な攻撃者への抑止力は限定的</strong>です。</p>
+
+  <h2>SSIDステルス（非公開）とは</h2>
+  <p>ネットワーク名（SSID）をあえて発信せず、一覧に表示させない設定です。「見えなければ狙われない」という発想です。</p>
+  <h3>その限界</h3>
+  <p>ですが、SSIDは接続時のやり取りなどで<strong>電波上に流れる</strong>ため、専用ツールを使えば拾えてしまいます。隠したつもりでも、<strong>完全に見えなくなるわけではありません</strong>。かえって接続の不具合を招くこともあります。</p>
+
+  <div class="tip">
+    <div class="tip-h">💡 ワンポイント</div>
+    <p>これらは「玄関に目隠しを置く」ような対策。ふらっと来た軽い相手への気休めにはなりますが、<strong>鍵そのものではありません</strong>。鍵にあたるのは、あくまで暗号化（WPA3/WPA2）と強いパスワードです。</p>
+  </div>
+
+  <h2>では、本当に有効な対策は？</h2>
+  <p>「効果が限定的」とはいえ、MACフィルタやSSIDステルスが無意味というわけではなく、<strong>本命の対策の上に乗せる補助</strong>と考えるのが正解です。優先順位はこうです。</p>
+  <ol>
+    <li><strong>【本命】暗号化をWPA3/WPA2に</strong> — <a href="/security/wpa.html">設定はこちら</a></li>
+    <li><strong>【本命】長く強いパスワード</strong></li>
+    <li><strong>【本命】機器のファームウェア更新</strong></li>
+    <li>【補助】ゲスト用Wi-Fiで<a href="/security/guest.html">ネットワーク分離</a></li>
+    <li>【気休め】MACフィルタ・SSIDステルス</li>
+  </ol>
+  <p>限られた手間をかけるなら、まずは上位3つ。ここが固まっていれば、一般家庭のセキュリティは十分に確保できます。</p>
+
+  <h2>まとめ</h2>
+  <ul>
+    <li>MACフィルタ・SSIDステルスは<strong>偽装・観測で突破可能</strong>で効果は限定的。</li>
+    <li>あくまで<strong>補助</strong>。本命は<strong>暗号化・強いパスワード・更新</strong>。</li>
+  </ul>
+
+  <div class="related">
+    <h2>次に読む</h2>
+    <div class="related-grid">
+      <a href="/security/wpa.html">WPA2とWPA3の違いと必須設定</a>
+      <a href="/security/encryption.html">Wi-Fi暗号化の歴史：WEPからWPA3まで</a>
+      <a href="/security/risks.html">タダ乗り・のぞき見のリスクと対策</a>
+      <a href="/security/guest.html">ゲスト用Wi-Fi・IoT機器の分離</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="f-inner">
+    <span>© 無線LAN研究室 — since 2001</span>
+    <span class="f-links"><a href="/about/">運営者について</a>・<a href="/contact/">お問い合わせ</a>・<a href="/privacy/">プライバシー</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

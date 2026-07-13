@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WPA2とWPA3の違いと今すぐやるべき設定｜無線LAN研究室</title>
+<meta name="description" content="Wi-Fiの暗号化方式WPA2とWPA3の違いをわかりやすく解説。安全性の差と、今すぐ確認・変更すべきルーター設定、強いパスワードの作り方までまとめます。">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="logo" href="/">
+      <span class="mark">📶</span>
+      <span><span class="name">無線LAN研究室</span><span class="since">since 2001・Wi-Fiの疑問に答える</span></span>
+    </a>
+    <nav class="gnav">
+      <a href="/basic/">基礎知識</a>
+      <a href="/spec/">規格・技術</a>
+      <a class="cur" href="/security/">セキュリティ</a>
+      <a href="/choose/">選び方</a>
+      <a href="/trouble/">お悩み解決</a>
+      <a href="/words/">用語辞典</a>
+    </nav>
+  </div>
+</header>
+
+<main class="article">
+  <div class="breadcrumb"><a href="/">ホーム</a> › <a href="/security/">セキュリティ</a> › WPA2とWPA3</div>
+  <span class="cat-badge">セキュリティ</span>
+  <h1>WPA2とWPA3の違いと今すぐやるべき設定</h1>
+  <div class="meta"><span>📅 2026/07/13 更新</span><span>⏱ 読了 約5分</span></div>
+
+  <p class="lead">家庭のWi-Fiセキュリティで、最も大切なのが<strong>暗号化方式</strong>の設定です。難しそうに見えますが、やることはシンプル。この記事では、WPA2とWPA3の違いと、今すぐ確認すべき設定を解説します。</p>
+
+  <h2>暗号化方式とは</h2>
+  <p>Wi-Fiの電波は壁を越えて外にも漏れています。もし通信が「素通し」だと、近くにいる第三者に中身を見られかねません。それを防ぐのが<strong>暗号化</strong>。通信をスクランブルして、パスワードを知る機器だけが解読できるようにする仕組みです。この暗号化のルールが「WPA2」「WPA3」といった<strong>暗号化方式</strong>です。</p>
+
+  <h2>WPA2とWPA3の違い</h2>
+  <p>結論から言うと、<strong>WPA3が現在の最新かつ最も安全</strong>な方式で、WPA2が長年の標準です。今も広く使われるWPA2で十分実用的ですが、WPA3はさらに弱点を補強しています。</p>
+  <table>
+    <thead><tr><th></th><th>WPA2</th><th>WPA3</th></tr></thead>
+    <tbody>
+      <tr><td>登場</td><td>2004年</td><td>2018年</td></tr>
+      <tr><td>安全性</td><td>実用十分</td><td>より強固</td></tr>
+      <tr><td>パスワード解析</td><td>総当たりに弱い面も</td><td>総当たり攻撃に強い</td></tr>
+      <tr><td>おすすめ</td><td>○</td><td>◎（対応機器なら最優先）</td></tr>
+    </tbody>
+  </table>
+  <p>WPA3は、パスワードを狙う<strong>総当たり（ブルートフォース）攻撃</strong>に強くなっているのが大きな進化です。なお、それ以前の「WEP」や「WPA」（無印）は<strong>今や危険なので使ってはいけません</strong>。詳しくは<a href="/security/encryption.html">暗号化の歴史</a>で解説しています。</p>
+
+  <h2>今すぐやるべき設定</h2>
+  <p>ルーターの管理画面（説明書記載のアドレスにブラウザでアクセス）から、次を確認しましょう。</p>
+  <ol>
+    <li><strong>暗号化方式をWPA3に</strong>…対応していればWPA3へ。古い機器も併用するなら「WPA2/WPA3」混在モードでOK。</li>
+    <li><strong>WEP・WPA（無印）は使わない</strong>…選択肢にあっても選ばない。</li>
+    <li><strong>強いパスワードにする</strong>…初期パスワードや単純な文字列は避ける（下記）。</li>
+    <li><strong>管理画面のログインパスワードも変更</strong>…Wi-Fiのパスワードとは別物。初期値のままは危険。</li>
+  </ol>
+
+  <div class="tip">
+    <div class="tip-h">💡 ワンポイント</div>
+    <p>強いパスワードのコツは「長さ」です。記号を混ぜるより、<strong>意味のない単語を4つほど並べた長い文字列</strong>（例：12文字以上）のほうが、覚えやすく破られにくくなります。</p>
+  </div>
+
+  <h2>まとめ</h2>
+  <ul>
+    <li>暗号化方式は<strong>WPA3が最優先</strong>、なければWPA2。<strong>WEP・WPAは使わない</strong>。</li>
+    <li>ルーター設定で<strong>暗号化方式・パスワード・管理画面のパスワード</strong>を見直す。</li>
+    <li>パスワードは<strong>長さ</strong>が命。</li>
+  </ul>
+
+  <div class="related">
+    <h2>次に読む</h2>
+    <div class="related-grid">
+      <a href="/security/risks.html">タダ乗り・のぞき見のリスクと対策</a>
+      <a href="/security/encryption.html">Wi-Fi暗号化の歴史：WEPからWPA3まで</a>
+      <a href="/security/guest.html">ゲスト用Wi-Fi・IoT機器の分離</a>
+      <a href="/choose/router.html">失敗しないルーターの選び方</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="f-inner">
+    <span>© 無線LAN研究室 — since 2001</span>
+    <span class="f-links"><a href="/about/">運営者について</a>・<a href="/contact/">お問い合わせ</a>・<a href="/privacy/">プライバシー</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
