@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/wireless/:path*", "destination": "/", "permanent": true },
+    { "source": "/link/:path*", "destination": "/", "permanent": true }
+  ]
+}
