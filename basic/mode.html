@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>通信モード：インフラストラクチャ vs アドホック｜無線LAN研究室</title>
+<meta name="description" content="無線LANの2つの通信モード「インフラストラクチャモード」と「アドホックモード」の違いと特徴、それぞれの利点と課題を解説します。">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="logo" href="/">
+      <span class="mark">📶</span>
+      <span><span class="name">無線LAN研究室</span><span class="since">since 2021・Wi-Fiの疑問に答える</span></span>
+    </a>
+    <nav class="gnav">
+      <a class="cur" href="/basic/">基礎知識</a>
+      <a href="/spec/">規格・技術</a>
+      <a href="/security/">セキュリティ</a>
+      <a href="/choose/">選び方</a>
+      <a href="/trouble/">お悩み解決</a>
+      <a href="/words/">用語辞典</a>
+    </nav>
+  </div>
+</header>
+
+<main class="article">
+  <div class="breadcrumb"><a href="/">ホーム</a> › <a href="/basic/">基礎知識</a> › 通信モード</div>
+  <span class="cat-badge">基礎知識</span>
+  <h1>通信モード：インフラストラクチャ vs アドホック</h1>
+  <div class="meta"><span>📅 2026/07/13 更新</span><span>⏱ 読了 約4分</span></div>
+
+  <p class="lead">無線LANの通信には、大きく2つの形（モード）があります。アクセスポイントを介する「インフラストラクチャモード」と、機器同士が直接つながる「アドホックモード」です。それぞれの仕組みと使いどころを見ていきましょう。</p>
+
+  <h2>インフラストラクチャモード</h2>
+  <p><strong>アクセスポイント（AP）を中心に、すべての通信がAPを経由する</strong>方式です。家庭やオフィスのWi-Fiは、ほぼすべてこのモードで動いています。</p>
+  <ul>
+    <li>APの通信範囲内にある端末は、すべてAP経由で通信できる。</li>
+    <li>APを増やせば通信エリアを広げられ、移動時には別のAPへ切り替える<strong>ハンドオーバー</strong>も可能。</li>
+    <li>有線ネットワークとの橋渡しもAPが担うため、インターネット接続もこの形になる。</li>
+  </ul>
+  <p>一方で、通信が常にAPを通るため、<strong>APとの接続が切れると通信も途切れる</strong>という弱点があります。端末同士のやり取りもいったんAPを経由するため、その分の遅延も生じます。</p>
+
+  <h2>アドホックモード</h2>
+  <p>アクセスポイントを使わず、<strong>複数の端末が直接つながって通信する</strong>方式です。ピアツーピア（P2P）ネットワークとも呼ばれます。</p>
+  <ul>
+    <li>APが不要なので、その場ですぐにローカルな通信網を作れる。</li>
+    <li>機器同士の距離や電波強度に左右されやすく、<strong>安定性の面では課題</strong>がある。</li>
+  </ul>
+  <p>手軽な半面、規模を大きくしにくいため、現在の家庭用Wi-Fiではほとんど使われません。機器同士を一時的に直結する用途で使われる考え方です。</p>
+
+  <h2>2つのモードを比較</h2>
+  <table>
+    <thead><tr><th></th><th>インフラストラクチャ</th><th>アドホック</th></tr></thead>
+    <tbody>
+      <tr><td>構成</td><td>APを中心に接続</td><td>端末同士が直接</td></tr>
+      <tr><td>エリア拡張</td><td>APを増やせば可能</td><td>難しい</td></tr>
+      <tr><td>安定性</td><td>高い</td><td>環境に左右される</td></tr>
+      <tr><td>主な用途</td><td>家庭・オフィスのWi-Fi</td><td>端末間の一時接続</td></tr>
+    </tbody>
+  </table>
+
+  <h2>まとめ</h2>
+  <ul>
+    <li>ふだん使うWi-Fiは、AP経由の<strong>インフラストラクチャモード</strong>。</li>
+    <li>APを使わず直接つなぐのが<strong>アドホックモード</strong>で、手軽だが安定性に課題。</li>
+  </ul>
+
+  <div class="related">
+    <h2>次に読む</h2>
+    <div class="related-grid">
+      <a href="/basic/access.html">アクセス制御：CSMA/CAのしくみ</a>
+      <a href="/basic/frame.html">通信フレームの構造</a>
+      <a href="/basic/what-is-wifi.html">無線LANとは？Wi-Fiとの違い</a>
+      <a href="/basic/devices.html">ルーター/中継機/AP/メッシュの違い</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="f-inner">
+    <span>© 無線LAN研究室 — since 2021</span>
+    <span class="f-links"><a href="/about/">運営者について</a>・<a href="/contact/">お問い合わせ</a>・<a href="/privacy/">プライバシー</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>アクセス制御：CSMA/CAのしくみ｜無線LAN研究室</title>
+<meta name="description" content="無線LANはなぜ電波の衝突を「回避」するのか。有線のCSMA/CDと比較しながら、CSMA/CA・隠れ端末問題・RTS/CTSの仕組みをわかりやすく解説します。">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="logo" href="/">
+      <span class="mark">📶</span>
+      <span><span class="name">無線LAN研究室</span><span class="since">since 2021・Wi-Fiの疑問に答える</span></span>
+    </a>
+    <nav class="gnav">
+      <a class="cur" href="/basic/">基礎知識</a>
+      <a href="/spec/">規格・技術</a>
+      <a href="/security/">セキュリティ</a>
+      <a href="/choose/">選び方</a>
+      <a href="/trouble/">お悩み解決</a>
+      <a href="/words/">用語辞典</a>
+    </nav>
+  </div>
+</header>
+
+<main class="article">
+  <div class="breadcrumb"><a href="/">ホーム</a> › <a href="/basic/">基礎知識</a> › アクセス制御</div>
+  <span class="cat-badge">基礎知識</span>
+  <h1>アクセス制御：CSMA/CAのしくみ</h1>
+  <div class="meta"><span>📅 2026/07/13 更新</span><span>⏱ 読了 約5分</span></div>
+
+  <p class="lead">1つの電波の道を、たくさんの機器が同時に使えば「衝突」が起きます。無線LANはこれをどう防いでいるのでしょうか。有線LANの方式と比べると、無線ならではの工夫が見えてきます。</p>
+
+  <h2>有線LANの方式：CSMA/CD</h2>
+  <p>有線のイーサネットでは、<strong>CSMA/CD</strong>という方式が使われてきました。仕組みはこうです。</p>
+  <ul>
+    <li><strong>CSMA（キャリアセンス多元接続）</strong>…送信前に通信路が空いているか確認し、使われていない時だけデータを送る。</li>
+    <li><strong>CD（衝突検出）</strong>…もし送信中に衝突が起きたら<strong>それを検出</strong>し、ランダムな時間だけ待ってから再送信する。</li>
+  </ul>
+  <p>有線では自分の送信と他者の送信が重なったことを「検出」できるため、この方式が成立します。</p>
+
+  <h2>無線LANの方式：CSMA/CA</h2>
+  <p>ところが無線では、事情が違います。電波は放射状に広がり、場所によって受信強度が大きく変わるため、<strong>「衝突が起きたこと」をその場で検出するのが難しい</strong>のです。そこで無線LANは、衝突を検出するのではなく<strong>あらかじめ避ける</strong>方式――<strong>CSMA/CA（衝突回避）</strong>を採用します。</p>
+  <ul>
+    <li>通信路が空いていることを確認する（ここは有線と同じ）。</li>
+    <li>すぐには送らず、さらに<strong>一定時間の待機とランダムな待ち時間</strong>を置いてから送信する。</li>
+    <li>これにより、複数の機器が同時に送信に踏み切る確率を下げ、衝突を未然に防ぐ。</li>
+  </ul>
+
+  <div class="tip">
+    <div class="tip-h">💡 ワンポイント</div>
+    <p>「検出（Detection）」ではなく「回避（Avoidance）」——この一字の違いが、有線と無線の設計思想の差を表しています。ぶつかってから対処できないので、ぶつからないように譲り合うわけです。</p>
+  </div>
+
+  <h2>隠れ端末問題とRTS/CTS</h2>
+  <p>無線ならではの難問が<strong>「隠れ端末問題」</strong>です。AとCがそれぞれ中央のBとは通信できても、AとCはお互いの電波が届かず、相手が送信中だと気づけない。すると両者が同時にBへ送り、Bのところで衝突してしまいます。</p>
+  <p>これを緩和するのが<strong>RTS/CTS</strong>という仕組みです。送信前に「送っていい？（RTS）」と問い合わせ、APが「どうぞ（CTS）」と全体に知らせることで、周囲の端末に「今は待つべき」と伝えます。混雑した環境での衝突を減らす仕掛けです。</p>
+
+  <h2>まとめ</h2>
+  <ul>
+    <li>有線は衝突を<strong>検出</strong>するCSMA/CD、無線は衝突を<strong>回避</strong>するCSMA/CA。</li>
+    <li>無線は衝突を検出しにくいため、待機と譲り合いで<strong>事前に避ける</strong>設計。</li>
+    <li><strong>隠れ端末問題</strong>への対策として<strong>RTS/CTS</strong>がある。</li>
+  </ul>
+
+  <div class="related">
+    <h2>次に読む</h2>
+    <div class="related-grid">
+      <a href="/basic/frame.html">通信フレームの構造</a>
+      <a href="/basic/mode.html">通信モード：インフラ vs アドホック</a>
+      <a href="/basic/modulation.html">変調技術：スペクトラム拡散とOFDM</a>
+      <a href="/trouble/slow/">Wi-Fiが遅い・重い時の対処</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="f-inner">
+    <span>© 無線LAN研究室 — since 2021</span>
+    <span class="f-links"><a href="/about/">運営者について</a>・<a href="/contact/">お問い合わせ</a>・<a href="/privacy/">プライバシー</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

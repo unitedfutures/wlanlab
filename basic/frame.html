@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>通信フレームの構造｜無線LAN研究室</title>
+<meta name="description" content="無線LAN（IEEE802.11）のMACフレームはどんな構造か。有線イーサネットとの違い、フレームコントロールや4つのアドレス、管理・制御・データフレームの分類を解説します。">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="logo" href="/">
+      <span class="mark">📶</span>
+      <span><span class="name">無線LAN研究室</span><span class="since">since 2021・Wi-Fiの疑問に答える</span></span>
+    </a>
+    <nav class="gnav">
+      <a class="cur" href="/basic/">基礎知識</a>
+      <a href="/spec/">規格・技術</a>
+      <a href="/security/">セキュリティ</a>
+      <a href="/choose/">選び方</a>
+      <a href="/trouble/">お悩み解決</a>
+      <a href="/words/">用語辞典</a>
+    </nav>
+  </div>
+</header>
+
+<main class="article">
+  <div class="breadcrumb"><a href="/">ホーム</a> › <a href="/basic/">基礎知識</a> › 通信フレーム</div>
+  <span class="cat-badge">基礎知識</span>
+  <h1>通信フレームの構造</h1>
+  <div class="meta"><span>📅 2026/07/13 更新</span><span>⏱ 読了 約5分</span></div>
+
+  <p class="lead">Wi-Fiで飛び交うデータは、「フレーム」という決まった形にまとめられて送られます。無線LAN（IEEE802.11）のフレームは、有線のイーサネットより少し複雑です。その中身をのぞいてみましょう。</p>
+
+  <h2>フレームとは</h2>
+  <p><strong>フレーム</strong>とは、通信データを送るためのひとまとまりの単位です。宛先や送信元の情報（ヘッダ）と、実際に送りたいデータ（ペイロード）、そして誤りを検出するための符号などで構成されます。</p>
+  <p>無線LANのMAC層では、ヘッダは最大30バイト、データ本体は最大2312バイト、末尾に誤り検出用の<strong>FCS（フレームチェックシーケンス）</strong>4バイトが付きます。</p>
+
+  <h2>イーサネットとの違い</h2>
+  <p>有線イーサネットのヘッダは、宛先アドレス6バイト＋送信元アドレス6バイト＋タイプ2バイトと、比較的シンプルです。これに対し無線LANのヘッダは、<strong>フレームコントロール、複数のアドレスフィールド、シーケンス番号</strong>などを持ち、より複雑になっています。電波という不確実な環境で、確実に届け先を制御する必要があるためです。</p>
+
+  <h2>フレームコントロール（FC）</h2>
+  <p>ヘッダの先頭にある16ビットの制御情報で、そのフレームの性質を細かく指定します。含まれる主な項目は次の通りです。</p>
+  <ul>
+    <li><strong>プロトコルバージョン／タイプ／サブタイプ</strong>…フレームの種類。</li>
+    <li><strong>To DS / From DS</strong>…フレームが無線LAN内で完結するのか、有線側（Distribution System）へ出入りするのかを示す。</li>
+    <li><strong>More Fragment / Retry / Power Management / More Data / WEP</strong>…分割の有無、再送か、省電力状態か、暗号化の有無など。</li>
+  </ul>
+
+  <h2>4つのアドレスフィールド</h2>
+  <p>無線LANのフレームは最大で<strong>4つのアドレス</strong>を持ちます。先ほどのTo DS / From DSの組み合わせによって、送信元・宛先・経由するアクセスポイントのアドレスをどう解釈するかが決まります。これにより、フレームが「無線内だけのものか」「有線側へ橋渡しされるものか」を正しく扱えます。</p>
+
+  <h2>3種類のフレーム</h2>
+  <p>フレームはタイプによって大きく3つに分類されます。</p>
+  <table>
+    <thead><tr><th>種類</th><th>役割</th><th>例</th></tr></thead>
+    <tbody>
+      <tr><td>管理フレーム</td><td>接続の確立・維持</td><td>ビーコン、認証、アソシエーション</td></tr>
+      <tr><td>制御フレーム</td><td>送受信の制御</td><td>RTS / CTS、ACK</td></tr>
+      <tr><td>データフレーム</td><td>実データの運搬</td><td>実際の通信データ</td></tr>
+    </tbody>
+  </table>
+  <p>ふだん意識する「通信」はデータフレームですが、その裏で管理フレームや制御フレームが絶えずやり取りされ、接続を支えています。</p>
+
+  <h2>まとめ</h2>
+  <ul>
+    <li>無線LANのフレームは<strong>ヘッダ＋データ＋FCS</strong>で構成される。</li>
+    <li>有線より複雑で、<strong>フレームコントロール</strong>と<strong>4つのアドレス</strong>で経路を制御。</li>
+    <li>役割ごとに<strong>管理・制御・データ</strong>の3フレームに分かれる。</li>
+  </ul>
+
+  <div class="related">
+    <h2>次に読む</h2>
+    <div class="related-grid">
+      <a href="/basic/access.html">アクセス制御：CSMA/CAのしくみ</a>
+      <a href="/basic/modulation.html">変調技術：スペクトラム拡散とOFDM</a>
+      <a href="/basic/mode.html">通信モード：インフラ vs アドホック</a>
+      <a href="/basic/standards.html">Wi-Fiの規格を整理【11b〜Wi-Fi 7】</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="f-inner">
+    <span>© 無線LAN研究室 — since 2021</span>
+    <span class="f-links"><a href="/about/">運営者について</a>・<a href="/contact/">お問い合わせ</a>・<a href="/privacy/">プライバシー</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

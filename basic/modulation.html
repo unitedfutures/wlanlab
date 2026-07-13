@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>変調技術：スペクトラム拡散とOFDM｜無線LAN研究室</title>
+<meta name="description" content="電波にデータを乗せる「変調技術」を解説。スペクトラム拡散（FHSS・DSSS）からOFDM、そしてWi-Fi 6のOFDMAまで、無線LANを支える技術の進化をたどります。">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="logo" href="/">
+      <span class="mark">📶</span>
+      <span><span class="name">無線LAN研究室</span><span class="since">since 2021・Wi-Fiの疑問に答える</span></span>
+    </a>
+    <nav class="gnav">
+      <a class="cur" href="/basic/">基礎知識</a>
+      <a href="/spec/">規格・技術</a>
+      <a href="/security/">セキュリティ</a>
+      <a href="/choose/">選び方</a>
+      <a href="/trouble/">お悩み解決</a>
+      <a href="/words/">用語辞典</a>
+    </nav>
+  </div>
+</header>
+
+<main class="article">
+  <div class="breadcrumb"><a href="/">ホーム</a> › <a href="/basic/">基礎知識</a> › 変調技術</div>
+  <span class="cat-badge">基礎知識</span>
+  <h1>変調技術：スペクトラム拡散とOFDM</h1>
+  <div class="meta"><span>📅 2026/07/13 更新</span><span>⏱ 読了 約6分</span></div>
+
+  <p class="lead">Wi-Fiは、目に見えない電波に「0と1」のデータを乗せて運んでいます。この「乗せ方」を<strong>変調</strong>と呼びます。無線LANの歴史は、この変調技術の進化の歴史でもあります。少し専門的ですが、順を追えば理解できます。</p>
+
+  <h2>スペクトラム拡散（SS）とは</h2>
+  <p>無線LANの土台にあるのが<strong>スペクトラム拡散</strong>という考え方です。信号を、あえて<strong>広い帯域に薄く広げて</strong>送る技術で、これによりノイズに強くなり、他の電波との干渉を受けにくくなります。初期の無線LANはこの方式で信頼性を確保しました。拡散のやり方には、大きく2種類あります。</p>
+
+  <h3>FHSS（周波数ホッピング方式）</h3>
+  <p>あらかじめ決めたパターンに沿って、<strong>使う周波数を高速で次々と切り替えながら</strong>送る方式です。4FSKやBPSKといった変調を使います。周波数の切り替えパターンを知らない第三者には傍受が難しく、干渉にも強いのが特徴です。</p>
+
+  <h3>DSSS（直接拡散方式）</h3>
+  <p><strong>PNコード（擬似ノイズコード）</strong>という特殊な符号を使って信号を広い帯域に拡散する方式です。IEEE802.11b（最大11Mbps）で採用されました。携帯電話のCDMA技術も同じ原理を利用しています。</p>
+
+  <h2>OFDM（直交周波数分割多重）</h2>
+  <p>高速化の鍵となったのが<strong>OFDM</strong>です。1本の速い信号を送る代わりに、<strong>多数のサブキャリア（細い電波）に分けて並列に送る</strong>方式です。それぞれの電波が互いに干渉しないよう「直交」する周波数に配置され、隣の帯域への漏れも抑えられます。</p>
+  <p>この並列送信により通信は大きく高速化し、IEEE802.11a / g（最大54Mbps）以降の高速化を支えました。以降のWi-Fiはこの方式が主流になります。</p>
+
+  <div class="tip">
+    <div class="tip-h">💡 ワンポイント</div>
+    <p>スペクトラム拡散が「電波を広げて丈夫にする」発想なら、OFDMは「電波を細かく分けて速くする」発想。信頼性から速度へ、時代の要求に合わせて主役が移ってきました。</p>
+  </div>
+
+  <h2>OFDMA — Wi-Fi 6の進化</h2>
+  <p>最新世代では、OFDMをさらに発展させた<strong>OFDMA</strong>が登場しました。OFDMが「1度に1台へまとめて送る」のに対し、OFDMAは<strong>細かく分けた電波を複数の機器に同時に割り当てられる</strong>のが違いです。</p>
+  <p>スマホや家電が何十台もつながる現代の家庭では、この「同時に効率よくさばく力」が効いてきます。Wi-Fi 6が<strong>多台数接続に強い</strong>と言われるのは、このOFDMAによるものです。</p>
+
+  <h2>変調技術の進化まとめ</h2>
+  <table>
+    <thead><tr><th>技術</th><th>主な採用</th><th>特徴</th></tr></thead>
+    <tbody>
+      <tr><td>FHSS / DSSS</td><td>11b</td><td>拡散で丈夫に・干渉に強い</td></tr>
+      <tr><td>OFDM</td><td>11a / g / n / ac</td><td>並列送信で高速化</td></tr>
+      <tr><td>OFDMA</td><td>Wi-Fi 6 以降</td><td>多台数を同時に効率よく</td></tr>
+    </tbody>
+  </table>
+
+  <h2>まとめ</h2>
+  <ul>
+    <li>変調とは<strong>電波にデータを乗せる技術</strong>。</li>
+    <li>初期は<strong>スペクトラム拡散（FHSS・DSSS）</strong>で信頼性を確保。</li>
+    <li><strong>OFDM</strong>で高速化し、<strong>OFDMA</strong>で多台数同時接続に強くなった。</li>
+  </ul>
+
+  <div class="related">
+    <h2>次に読む</h2>
+    <div class="related-grid">
+      <a href="/basic/standards.html">Wi-Fiの規格を整理【11b〜Wi-Fi 7】</a>
+      <a href="/basic/frame.html">通信フレームの構造</a>
+      <a href="/basic/access.html">アクセス制御：CSMA/CAのしくみ</a>
+      <a href="/basic/frequency.html">2.4 / 5 / 6GHzの違い</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="f-inner">
+    <span>© 無線LAN研究室 — since 2021</span>
+    <span class="f-links"><a href="/about/">運営者について</a>・<a href="/contact/">お問い合わせ</a>・<a href="/privacy/">プライバシー</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
