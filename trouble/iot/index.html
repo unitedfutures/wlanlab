@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>スマート家電・IoT機器がWi-Fiにつながらない時の対処｜無線LAN研究室</title>
+<meta name="description" content="見守りカメラ・スマートスピーカー・スマート家電などのIoT機器がWi-Fiにつながらない原因と対処法。2.4GHz帯の問題やSSIDの選び方を中心にわかりやすく解説します。">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="logo" href="/">
+      <span class="mark">📶</span>
+      <span><span class="name">無線LAN研究室</span><span class="since">since 2001・Wi-Fiの疑問に答える</span></span>
+    </a>
+    <nav class="gnav">
+      <a href="/basic/">基礎知識</a>
+      <a href="/spec/">規格・技術</a>
+      <a href="/security/">セキュリティ</a>
+      <a href="/choose/">選び方</a>
+      <a class="cur" href="/trouble/">お悩み解決</a>
+      <a href="/words/">用語辞典</a>
+    </nav>
+  </div>
+</header>
+
+<main class="article">
+  <div class="breadcrumb"><a href="/">ホーム</a> › <a href="/trouble/">お悩み解決</a> › 機器がつながらない</div>
+  <span class="cat-badge">お悩み解決</span>
+  <h1>スマート家電・IoT機器がWi-Fiにつながらない時の対処</h1>
+  <div class="meta"><span>📅 2026/07/13 更新</span><span>⏱ 読了 約5分</span></div>
+
+  <p class="lead">スマホやPCはつながるのに、見守りカメラやスマートスピーカー、スマート家電だけがWi-Fiにつながらない——。実はこれ、原因の多くが「周波数帯」にあります。順に確認していきましょう。</p>
+
+  <div class="quickfix">
+    <div class="qh">⚡ まず確認（最頻出の原因）</div>
+    <ol>
+      <li>接続先を<strong>2.4GHz帯のSSID</strong>にする（多くのIoT機器は5GHz非対応）</li>
+      <li>スマホも一時的に同じ2.4GHzにつないで設定する</li>
+      <li>機器とルーターを再起動する</li>
+    </ol>
+  </div>
+
+  <h2>いちばん多い原因：2.4GHzにつながっていない</h2>
+  <p>見守りカメラ・スマートスピーカー・スマートプラグなどの多くのIoT機器は、<strong>2.4GHz帯にしか対応していません</strong>。ところが設定しようとするスマホが5GHzにつながっていると、うまく連携できずに失敗することがあります。</p>
+  <p>対処は、<strong>設定するスマホも一時的に2.4GHzのSSIDに切り替える</strong>こと。これだけで解決するケースが非常に多いです。設定が終われば、スマホは5GHzに戻して構いません。</p>
+
+  <div class="tip">
+    <div class="tip-h">💡 ワンポイント</div>
+    <p>2.4GHzと5GHzのSSIDが同じ名前（バンドステアリング）になっていると、機器がどちらにつなぐか選べず失敗の原因に。設定時だけ<strong>SSIDを分けて2.4GHz専用の接続先を用意</strong>すると、IoT機器の設定が安定します。</p>
+  </div>
+
+  <h2>それでもつながらない場合</h2>
+  <ul>
+    <li><strong>電波が届いているか確認</strong>…設置場所が遠いと弱くて失敗。ルーターの近くで設定する。</li>
+    <li><strong>パスワードを正確に</strong>…大文字小文字・記号を間違えていないか。</li>
+    <li><strong>接続台数の上限を確認</strong>…家じゅうの機器が多いと上限に達していることも。</li>
+    <li><strong>ゲスト用や特殊なSSIDは避ける</strong>…メインの2.4GHzで設定する。</li>
+    <li><strong>機器・アプリを最新に</strong>…ファーム／アプリの更新で直ることがある。</li>
+  </ul>
+
+  <p>IoT機器はセキュリティの観点から、設定後に<a href="/security/guest.html">専用ネットワークへ分離</a>しておくのもおすすめです。</p>
+
+  <div class="cta">
+    <span style="font-size:26px;">🛒</span>
+    <div class="ct">
+      <div class="cta-t">機器が増えて不安定なら</div>
+      <div class="cta-s">接続台数に余裕のあるルーターに替えると、IoTが多い家でも安定します。</div>
+    </div>
+    <a class="cta-btn" href="/choose/router.html">選び方を見る</a>
+  </div>
+
+  <h2>まとめ</h2>
+  <ul>
+    <li>IoT機器の多くは<strong>2.4GHz専用</strong>。まずここを確認。</li>
+    <li>設定時は<strong>スマホも2.4GHzに</strong>切り替えると成功しやすい。</li>
+    <li>届く距離・パスワード・接続台数もチェック。</li>
+  </ul>
+
+  <div class="related">
+    <h2>あわせて読みたい</h2>
+    <div class="related-grid">
+      <a href="/basic/frequency.html">2.4 / 5 / 6GHzの違いと使い分け</a>
+      <a href="/security/guest.html">ゲスト用Wi-Fi・IoT機器の分離</a>
+      <a href="/trouble/range/">電波が届かない時の対処</a>
+      <a href="/choose/router.html">失敗しないルーターの選び方</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="f-inner">
+    <span>© 無線LAN研究室 — since 2001</span>
+    <span class="f-links"><a href="/about/">運営者について</a>・<a href="/contact/">お問い合わせ</a>・<a href="/privacy/">プライバシー</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -117,6 +117,24 @@ tbody tr:nth-child(even){background:var(--surface-alt);}
 .related-grid a:hover{border-color:var(--border-strong); text-decoration:none;}
 .related-grid a::before{content:"→"; color:var(--accent); font-weight:700;}
 
+/* trouble / diagnostic blocks */
+.quickfix{background:var(--accent-bg); border-radius:12px; padding:16px 18px; margin:0 0 24px;}
+.quickfix .qh{font-weight:600; color:var(--accent-dark); font-size:15px; margin-bottom:8px;}
+.quickfix ol{margin:0; padding-left:1.3em; color:var(--accent-dark);}
+.quickfix li{margin-bottom:6px;}
+.step{border:1px solid var(--border); border-radius:12px; padding:14px 16px; margin:0 0 10px; background:var(--surface);}
+.step .sh{display:flex; align-items:center; gap:8px; margin-bottom:6px;}
+.step .sbadge{font-size:12px; font-weight:600; color:var(--accent); background:var(--accent-bg); padding:2px 8px; border-radius:4px; white-space:nowrap;}
+.step .st{font-weight:600;}
+.step p{margin:0; font-size:14px; color:var(--text-sub); line-height:1.7;}
+.step-arrow{text-align:center; color:var(--text-muted); margin:0 0 10px; font-size:18px;}
+.cta{background:var(--accent-bg); border-radius:12px; padding:16px 18px; margin:24px 0; display:flex; align-items:center; gap:14px;}
+.cta .ct{flex:1;}
+.cta .cta-t{font-weight:600; color:var(--accent-dark);}
+.cta .cta-s{font-size:13px; color:var(--accent-dark); line-height:1.6;}
+.cta .cta-btn{background:var(--accent); color:#fff; font-size:13px; font-weight:600; padding:9px 16px; border-radius:8px; white-space:nowrap;}
+.cta .cta-btn:hover{background:var(--accent-dark); text-decoration:none;}
+
 /* footer */
 .site-footer{background:var(--surface); border-top:1px solid var(--border); padding:20px;}
 .site-footer .f-inner{max-width:820px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; font-size:12px; color:var(--text-muted);}
