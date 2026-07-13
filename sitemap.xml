@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://wlanlab.net/</loc><lastmod>2026-07-14</lastmod><priority>1.0</priority></url>
+
+  <url><loc>https://wlanlab.net/basic/</loc><lastmod>2026-07-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wlanlab.net/basic/what-is-wifi.html</loc><lastmod>2026-07-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://wlanlab.net/basic/frequency.html</loc><lastmod>2026-07-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://wlanlab.net/basic/devices.html</loc><lastmod>2026-07-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://wlanlab.net/basic/standards.html</loc><lastmod>2026-07-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://wlanlab.net/basic/mode.html</loc><lastmod>2026-07-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://wlanlab.net/basic/access.html</loc><lastmod>2026-07-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://wlanlab.net/basic/frame.html</loc><lastmod>2026-07-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://wlanlab.net/basic/modulation.html</loc><lastmod>2026-07-14</lastmod><priority>0.6</priority></url>
+
+  <url><loc>https://wlanlab.net/spec/</loc><lastmod>2026-07-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wlanlab.net/spec/wifi6.html</loc><lastmod>2026-07-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://wlanlab.net/spec/wifi6e.html</loc><lastmod>2026-07-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://wlanlab.net/spec/wifi7.html</loc><lastmod>2026-07-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://wlanlab.net/spec/wifi6-vs-wifi7.html</loc><lastmod>2026-07-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wlanlab.net/spec/mimo.html</loc><lastmod>2026-07-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://wlanlab.net/spec/channel.html</loc><lastmod>2026-07-14</lastmod><priority>0.6</priority></url>
+
+  <url><loc>https://wlanlab.net/security/</loc><lastmod>2026-07-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wlanlab.net/security/wpa.html</loc><lastmod>2026-07-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://wlanlab.net/security/risks.html</loc><lastmod>2026-07-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://wlanlab.net/security/public-wifi.html</loc><lastmod>2026-07-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://wlanlab.net/security/guest.html</loc><lastmod>2026-07-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://wlanlab.net/security/encryption.html</loc><lastmod>2026-07-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://wlanlab.net/security/myths.html</loc><lastmod>2026-07-14</lastmod><priority>0.6</priority></url>
+
+  <url><loc>https://wlanlab.net/choose/</loc><lastmod>2026-07-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wlanlab.net/choose/router.html</loc><lastmod>2026-07-14</lastmod><priority>0.9</priority></url>
+
+  <url><loc>https://wlanlab.net/trouble/</loc><lastmod>2026-07-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wlanlab.net/trouble/slow/</loc><lastmod>2026-07-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wlanlab.net/trouble/disconnect/</loc><lastmod>2026-07-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://wlanlab.net/trouble/range/</loc><lastmod>2026-07-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://wlanlab.net/trouble/iot/</loc><lastmod>2026-07-14</lastmod><priority>0.7</priority></url>
+
+  <url><loc>https://wlanlab.net/words/</loc><lastmod>2026-07-14</lastmod><priority>0.6</priority></url>
+</urlset>
