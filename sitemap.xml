@@ -28,8 +28,10 @@
   <url><loc>https://wlanlab.net/security/encryption.html</loc><lastmod>2026-07-14</lastmod><priority>0.6</priority></url>
   <url><loc>https://wlanlab.net/security/myths.html</loc><lastmod>2026-07-14</lastmod><priority>0.6</priority></url>
 
-  <url><loc>https://wlanlab.net/choose/</loc><lastmod>2026-07-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://wlanlab.net/choose/</loc><lastmod>2026-07-16</lastmod><priority>0.8</priority></url>
   <url><loc>https://wlanlab.net/choose/router.html</loc><lastmod>2026-07-14</lastmod><priority>0.9</priority></url>
+  <url><loc>https://wlanlab.net/choose/mesh/</loc><lastmod>2026-07-16</lastmod><priority>0.9</priority></url>
+  <url><loc>https://wlanlab.net/choose/extender/</loc><lastmod>2026-07-16</lastmod><priority>0.8</priority></url>
 
   <url><loc>https://wlanlab.net/trouble/</loc><lastmod>2026-07-14</lastmod><priority>0.8</priority></url>
   <url><loc>https://wlanlab.net/trouble/slow/</loc><lastmod>2026-07-14</lastmod><priority>0.8</priority></url>
@@ -38,4 +40,8 @@
   <url><loc>https://wlanlab.net/trouble/iot/</loc><lastmod>2026-07-14</lastmod><priority>0.7</priority></url>
 
   <url><loc>https://wlanlab.net/words/</loc><lastmod>2026-07-14</lastmod><priority>0.6</priority></url>
+
+  <url><loc>https://wlanlab.net/about/</loc><lastmod>2026-07-16</lastmod><priority>0.3</priority></url>
+  <url><loc>https://wlanlab.net/contact/</loc><lastmod>2026-07-16</lastmod><priority>0.3</priority></url>
+  <url><loc>https://wlanlab.net/privacy/</loc><lastmod>2026-07-16</lastmod><priority>0.3</priority></url>
 </urlset>

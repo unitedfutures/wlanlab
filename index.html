@@ -16,6 +16,17 @@
 
   gtag('config', 'G-Z1B1KHV0WV');
 </script>
+<link rel="canonical" href="https://wlanlab.net/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="無線LAN研究室">
+<meta property="og:type" content="website">
+<meta property="og:title" content="無線LAN研究室｜Wi-Fiの疑問に答える">
+<meta property="og:description" content="無線LAN研究室は、Wi-Fiのつながらない・遅いの対処から、規格の解説、失敗しないルーターの選び方までをやさしく解説する情報サイトです。">
+<meta property="og:url" content="https://wlanlab.net/">
+<meta property="og:image" content="https://wlanlab.net/assets/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<script src="/assets/site.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"無線LAN研究室","alternateName":"wlanlab.net","url":"https://wlanlab.net/"}</script>
 </head>
 <body>
 
@@ -43,10 +54,13 @@
   <span class="hero-badge">創設から続く、Wi-Fiを見つづける研究室</span>
   <h1>無線LANのこと、ここで解決。</h1>
   <p>つながらない・遅いの対処から、Wi-Fi 7までの技術解説、失敗しないルーターの選び方まで。</p>
-  <div class="hero-search">
-    <span class="s-icon">🔍</span>
-    <span class="s-ph">例：2階に電波が届かない</span>
-    <span class="s-btn">検索</span>
+  <div class="search-wrap">
+    <div class="hero-search">
+      <span class="s-icon">🔍</span>
+      <input id="site-search" type="search" placeholder="例：2階に電波が届かない" autocomplete="off" aria-label="サイト内検索">
+      <button class="s-btn" id="search-go">検索</button>
+    </div>
+    <div id="search-results" class="search-results" aria-live="polite"></div>
   </div>
 </section>
 
@@ -80,9 +94,10 @@
 
   <h2 class="sec-h">新着・更新記事</h2>
   <div class="list">
+    <a class="row" href="/choose/mesh/"><span class="tag-c accent">選び方</span><span class="row-t">メッシュWi-Fiの選び方とおすすめ【2026年版】</span><span class="row-d">07/16</span></a>
+    <a class="row" href="/choose/extender/"><span class="tag-c accent">選び方</span><span class="row-t">Wi-Fi中継機の選び方とおすすめ【2026年版】</span><span class="row-d">07/16</span></a>
     <a class="row" href="/choose/router.html"><span class="tag-c accent">選び方</span><span class="row-t">失敗しないWi-Fiルーターの選び方【2026年版】</span><span class="row-d">07/09</span></a>
-    <a class="row" href="/trouble/slow/"><span class="tag-c">お悩み</span><span class="row-t">Wi-Fiが夜だけ遅い原因と対処法</span><span class="row-d">07/05</span></a>
-    <a class="row" href="/basic/devices.html"><span class="tag-c">基礎</span><span class="row-t">ルーター/中継機/AP/メッシュの違い</span><span class="row-d">07/13</span></a>
+    <a class="row" href="/trouble/slow/"><span class="tag-c">お悩み</span><span class="row-t">Wi-Fiが遅い・重い 原因と対処法</span><span class="row-d">07/13</span></a>
   </div>
 
 </main>

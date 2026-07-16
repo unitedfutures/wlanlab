@@ -34,7 +34,21 @@ nav.gnav a.cur{color:var(--accent); font-weight:600;}
 .hero-search{display:flex; align-items:center; gap:8px; max-width:440px; margin:0 auto; background:var(--surface); border:1px solid var(--border-strong); border-radius:26px; padding:6px 6px 6px 18px;}
 .hero-search .s-icon{font-size:16px;}
 .hero-search .s-ph{flex:1; text-align:left; font-size:14px; color:var(--text-muted);}
-.hero-search .s-btn{background:var(--text); color:#fff; font-size:13px; padding:8px 18px; border-radius:20px;}
+.hero-search .s-btn{background:var(--text); color:#fff; font-size:13px; padding:8px 18px; border-radius:20px; border:none; cursor:pointer; font-family:inherit;}
+.hero-search input{flex:1; border:none; background:none; font-size:14px; color:var(--text); outline:none; font-family:inherit; min-width:0;}
+.hero-search input::placeholder{color:var(--text-muted);}
+.search-wrap{position:relative; max-width:440px; margin:0 auto;}
+.search-wrap .hero-search{max-width:none;}
+.search-results{position:absolute; left:0; right:0; top:calc(100% + 6px); background:var(--surface); border:1px solid var(--border); border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,.10); text-align:left; overflow:hidden; z-index:30; display:none;}
+.search-results.show{display:block;}
+.search-results a{display:flex; gap:10px; align-items:center; padding:11px 14px; font-size:14px; color:var(--text); border-bottom:1px solid var(--border);}
+.search-results a:last-child{border-bottom:none;}
+.search-results a:hover{background:var(--surface-alt); text-decoration:none;}
+.search-results .cat{font-size:11px; color:var(--accent); background:var(--accent-bg); padding:2px 8px; border-radius:4px; white-space:nowrap;}
+.search-results .none{padding:12px 14px; font-size:13px; color:var(--text-muted);}
+
+/* mobile menu */
+.menu-btn{display:none; background:none; border:1px solid var(--border); border-radius:8px; font-size:18px; line-height:1; padding:6px 10px; color:var(--text-sub); cursor:pointer;}
 
 /* home sections */
 main.home{max-width:820px; margin:0 auto; padding:8px 20px 60px;}
@@ -160,5 +174,8 @@ tbody tr:nth-child(even){background:var(--surface-alt);}
   .product{flex-wrap:wrap;}
   .product .buy{width:100%; text-align:left; display:flex; align-items:center; gap:12px;}
   nav.gnav{display:none;}
+  .menu-btn{display:block;}
+  .site-header .inner{position:relative;}
+  nav.gnav.open{display:flex; flex-direction:column; gap:12px; position:absolute; top:calc(100% + 8px); right:12px; background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:14px 20px; box-shadow:0 10px 30px rgba(0,0,0,.12); z-index:40; font-size:14px;}
   .site-footer .f-inner{flex-direction:column; gap:6px; text-align:center;}
 }
