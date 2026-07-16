@@ -37,7 +37,6 @@ var PAGES=[
  {t:"用語：SSID",u:"/words/#device",c:"辞典",k:"ssid essid とは"},
  {t:"用語：WPA3",u:"/words/#security",c:"辞典",k:"wpa3 とは"},
  {t:"用語：VPN",u:"/words/#security",c:"辞典",k:"vpn とは"},
- {t:"運営者について",u:"/about/",c:"サイト情報",k:"運営 会社 について"},
  {t:"お問い合わせ",u:"/contact/",c:"サイト情報",k:"問い合わせ 連絡 メール"}
 ];
 
