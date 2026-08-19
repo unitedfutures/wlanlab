@@ -1,5 +1,11 @@
 {
   "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.wlanlab.net" }],
+      "destination": "https://wlanlab.net/:path*",
+      "permanent": true
+    },
     { "source": "/wireless/:path*", "destination": "/", "permanent": true },
     { "source": "/link/:path*", "destination": "/", "permanent": true }
   ]
