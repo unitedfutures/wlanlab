@@ -1,6 +1,9 @@
 {
   "redirects": [
     { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/wireless/frame.php", "destination": "/basic/frame.html", "permanent": true },
+    { "source": "/wireless/security.php", "destination": "/security/", "permanent": true },
+    { "source": "/wireless/hot_sec.php", "destination": "/security/", "permanent": true },
     { "source": "/wireless", "destination": "/basic/", "permanent": true },
     { "source": "/wireless/", "destination": "/basic/", "permanent": true },
     { "source": "/wireless/:path*", "destination": "/basic/", "permanent": true },
