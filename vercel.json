@@ -2,8 +2,10 @@
   "redirects": [
     { "source": "/index.html", "destination": "/", "permanent": true },
     { "source": "/wireless", "destination": "/basic/", "permanent": true },
+    { "source": "/wireless/", "destination": "/basic/", "permanent": true },
     { "source": "/wireless/:path*", "destination": "/basic/", "permanent": true },
     { "source": "/link", "destination": "/trouble/", "permanent": true },
+    { "source": "/link/", "destination": "/trouble/", "permanent": true },
     { "source": "/link/:path*", "destination": "/trouble/", "permanent": true }
   ]
 }
